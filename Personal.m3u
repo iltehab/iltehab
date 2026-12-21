@@ -117,4 +117,4 @@ http://204.52.191.254:80/play/live.php?mac=00:1A:79:BB:81:24&stream=717658&exten
 https://wbd.skandha.tv/TLC_HD_India/TLC_HD_India.isml/.mpd
 #EXTINF:0, Star Movies Select
 #EXTGRP: UK
-http://103.135.253.32:8080/STAR-MOVIES/index.m3u8
+http://s3.ideationtec.live/B_BBC_Earth/B_BBC_Earth.m3u8
